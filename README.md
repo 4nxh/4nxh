@@ -2,6 +2,14 @@
 Hi, I’m Ansh Dubey 👋<br>An AI and Machine Learning student at NIU, curious about how data and intelligent systems can be used to solve real-world problems.<br><br>I’m building a strong foundation in Python, machine learning basics, and data analysis, and I enjoy experimenting with different models, datasets, and approaches to better understand how AI works beyond theory. My learning currently focuses on supervised and unsupervised learning, model evaluation, and introductory neural networks.<br><br>Alongside academics, I like exploring small hands-on projects and keeping myself updated with emerging trends in AI and automation 🚀. I believe consistent practice, curiosity, and learning from mistakes are key to growing in this field.<br><br>I’m open to learning opportunities, internships, and conversations with people who share an interest in AI and machine learning. Always happy to connect and learn 🤝
 
 
+## 🚀 Projects
+
+- **[VERA](https://github.com/4nxh/VERA)** — Identity document screening prototype for Aadhaar, PAN, passport, and driving licence documents. [Live app](https://vera-sigma-seven.vercel.app/)
+- **[Moxiebooth](https://github.com/4nxh/Moxiebooth)** — A Japanese retro inspired photobooth in the browser, with live camera effects, video, photo strips, and a private gallery. [Live app](https://moxiebooth.vercel.app/)
+- **[AeroMedia](https://github.com/4nxh/AeroMedia)** — Gesture controlled media player that uses webcam hand tracking to play, pause, skip, and control volume.
+- **[Vibe Maps 2.0](https://github.com/4nxh/VibeMaps-v2.0)** — City vibe dashboard with a live map, weather and air quality panels, rankings, and a sentiment feed. [Live app](https://vibe-maps-v2-0.vercel.app/)
+- **[UniSync Student ERP](https://github.com/4nxh/ERP)** — Student ERP prototype with attendance, academics, notices, fees, and an AI academic co-pilot. [Live app](https://erp-nu-five.vercel.app/)
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/4nshdubey) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/4nsh-dubey) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ansh1647dubey@gmail.com) 
 
