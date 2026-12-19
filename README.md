@@ -72,12 +72,6 @@ I like shipping things people can open and try, so almost every project below ha
 
 </div>
 
-## Currently
-
-- Building in public and polishing VERA, my document screening project
-- Learning how to take ML models from notebooks into dependable products
-- Open to software and AI internships, and to conversations with people building in computer vision and document AI
-
 <div align="center">
 
 **The best way to reach me is [LinkedIn](https://linkedin.com/in/4nsh-dubey) or [email](mailto:ansh1647dubey@gmail.com). Portfolio at [ansh.space](https://ansh.space).**
