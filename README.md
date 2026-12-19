@@ -41,7 +41,6 @@ I like shipping things people can open and try, so almost every project below ha
 | [AeroMedia](https://github.com/4nxh/AeroMedia) | Gesture controlled media player using webcam hand tracking to play, pause, skip and control volume | Code only |
 | [Vibe Maps 2.0](https://github.com/4nxh/VibeMaps-v2.0) | City vibe dashboard with a live map, weather and air quality panels, rankings and a sentiment feed | [Open app](https://vibe-maps-v2-0.vercel.app/) |
 | [UniSync](https://github.com/4nxh/ERP) | Student ERP prototype with attendance, academics, notices, fees, syllabus and a digital ID | [Open app](https://erp-nu-five.vercel.app/) |
-| [ansh.space](https://github.com/4nxh/ansh.space) | My portfolio site, plain HTML, CSS and JavaScript, deployed from this account | [ansh.space](https://ansh.space) |
 
 ## Tech I work with
 
