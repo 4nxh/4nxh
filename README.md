@@ -38,7 +38,7 @@ I like shipping things people can open and try, so almost every project below ha
 | --- | --- | --- |
 | [VERA](https://github.com/4nxh/VERA) | Screens Aadhaar, PAN, passport and driving licence documents with OCR, checksum validation, tampering checks and a risk score | [Open app](https://vera-sigma-seven.vercel.app/) |
 | [Moxiebooth](https://github.com/4nxh/Moxiebooth) | Japanese retro photobooth in the browser with 63 live camera effects, face lenses, video and collectible photo strips | [Open app](https://moxiebooth.vercel.app/) |
-| [AeroMedia](https://github.com/4nxh/AeroMedia) | Gesture controlled media player using webcam hand tracking to play, pause, skip and control volume | Code only |
+| [AeroMedia](https://github.com/4nxh/AeroMedia) | Gesture controlled media player using webcam hand tracking to play, pause, skip and control volume | [Live demo](https://aero-media-swart.vercel.app) |
 | [Vibe Maps 2.0](https://github.com/4nxh/VibeMaps-v2.0) | City vibe dashboard with a live map, weather and air quality panels, rankings and a sentiment feed | [Open app](https://vibe-maps-v2-0.vercel.app/) |
 | [UniSync](https://github.com/4nxh/ERP) | Student ERP prototype with attendance, academics, notices, fees, syllabus and a digital ID | [Open app](https://erp-nu-five.vercel.app/) |
 
