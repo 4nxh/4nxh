@@ -21,15 +21,6 @@ I am a third year B.Tech CSE student at Noida International University, speciali
 
 I like shipping things people can open and try, so almost every project below has a live demo. Right now I am going deeper into model integration, OCR pipelines, and making ML features reliable outside a notebook.
 
-```python
-ansh = {
-    "studying": "B.Tech CSE, AI and ML, NIU, class of 2028",
-    "building": ["VERA", "Moxiebooth", "AeroMedia", "UniSync"],
-    "working_with": ["Python", "OpenCV", "MediaPipe", "FastAPI", "React", "TypeScript"],
-    "interested_in": ["Computer vision", "Document AI", "Applied ML products"],
-    "open_to": "Software and AI internships and roles",
-}
-```
 
 ## Featured projects
 
