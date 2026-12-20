@@ -17,7 +17,7 @@
 
 ## About me
 
-I am a third year B.Tech CSE student at Noida International University, specialising in AI and Machine Learning. Most of what I build sits where computer vision meets a real product: screening identity documents, tracking hands to control media, and turning a browser camera into a photobooth.
+I am a B.Tech CSE student, specialising in AI and Machine Learning. Most of what I build sits where computer vision meets a real product: screening identity documents, tracking hands to control media, and turning a browser camera into a photobooth.
 
 I like shipping things people can open and try, so almost every project below has a live demo. Right now I am going deeper into model integration, OCR pipelines, and making ML features reliable outside a notebook.
 
